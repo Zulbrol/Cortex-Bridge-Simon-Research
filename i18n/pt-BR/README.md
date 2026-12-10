@@ -1,4 +1,4 @@
-[English / original](../../README.md) · [Português (Brasil)](./README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Idiomas](../README.md)
+[English](../../README.md) · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [简体中文](../zh-Hans/README.md) · [All languages](../README.md)
 
 <p align="center"><img src="../../media/branding/research-banner.svg" alt="Cortex Bridge Simon — pesquisa em IA com prioridade à execução local" width="100%"></p>
 

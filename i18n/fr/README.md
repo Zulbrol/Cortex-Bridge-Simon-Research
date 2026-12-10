@@ -1,4 +1,4 @@
-[English / original](../../README.md) · [Français](./README.md) · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md) · [Langues](../README.md)
+[English](../../README.md) · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [简体中文](../zh-Hans/README.md) · [All languages](../README.md)
 
 <p align="center"><img src="../../media/branding/research-banner.svg" alt="Cortex Bridge Simon — recherche sur l’IA privilégiant le local" width="100%"></p>
 
