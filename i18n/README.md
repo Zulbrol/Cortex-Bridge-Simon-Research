@@ -12,7 +12,7 @@ Target: the ten most spoken languages by total speakers (Ethnologue 2026, native
 | [العربية](ar/README.md) | ar | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
 | [Français](fr/README.md) | fr | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
 | Bengali | bn | Pending |
-| Indonesian | id | Pending |
+| [Bahasa Indonesia](id/README.md) | id | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
 | Urdu | ur | Pending |
 
 Source snapshot: `816ada3a8eccc08d47150c60a48fef7591caaa74`. Ranking reference: https://www.ethnologue.com/insights/ethnologue200/ .
