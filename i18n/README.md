@@ -7,7 +7,7 @@ Target: the ten most spoken languages by total speakers (Ethnologue 2026, native
 | [English](../README.md) | en | Reference |
 | [Português (Brasil)](pt-BR/README.md) | pt-BR | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
 | [简体中文](zh-Hans/README.md) | zh-Hans | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
-| Hindi | hi | Pending |
+| [हिन्दी](hi/README.md) | hi | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
 | [Español](es/README.md) | es | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
 | Modern Standard Arabic | ar | Pending |
 | [Français](fr/README.md) | fr | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
