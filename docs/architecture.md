@@ -1,48 +1,56 @@
 # Architecture and data boundaries
 
-## Documented development baseline
-
-The diagram represents the architecture described by the existing project documentation, not a verified full-stack installation. The earlier Bridge pilot is restricted to the host machine. Simon's earlier documented version uses cloud voice services and can use a local Cortex text fallback. Full integration must be revalidated on the latest build.
+## Historical baseline
 
 ```mermaid
 flowchart LR
-    U[User] --> S[Simon assistant]
-    U --> C[Cortex desktop workflows]
-    S -. Historical local text fallback .-> G[Local Cortex gateway]
-    S -. Historical remote voice path .-> R[External AI services]
-    B[Bridge pilot] --> G
-    C --> G
-    G --> L[Local model runtime]
-    G -. Configured remote route .-> R
+    S[Historical Simon] -. Local text fallback .-> G[Cortex Gateway]
+    S -. Remote voice .-> R[Cloud provider]
+    C[Cortex desktop] --> G
+    B[Bridge loopback pilot] --> G
+    G --> L[Local runtime]
+    G -. Configured route .-> R
 ```
 
-The documented Cortex gateway provides configurable routing, local inference, workflow context and checkpoints. The Bridge pilot adds a local authenticated API for clients and a dedicated local inference route. The historical Simon interface offers voice, text and task interactions. These features are described in separate development repositories; documentation alone does not prove that their newest builds operate together.
+This is the earlier documented design, not evidence of the latest integrated release.
+
+## December bench
+
+```mermaid
+flowchart LR
+    S[Simon candidate / Chromium] --> B[Bridge listener]
+    B --> G[Local Gateway]
+    C[Cortex test client] --> G
+    M[MCP tools] --> G
+    G --> T[Controlled inference fixture]
+    S -. Separate bench .-> P[Piper PCM / test sink]
+```
+
+Recorded client isolation, recovery and tool tests are on bench candidates, not necessarily the same revision. MCP retest involved no inference. Local speech synthesis was tested separately. See [evidence](evidence.md).
 
 ## Proposed appliance
 
 ```mermaid
 flowchart LR
-    subgraph LAN[Home or small-business network]
-      D[Authorized client devices] --> A[Authenticated local access]
-      A --> B[Bridge service]
-      B --> C[Cortex orchestration and gateway]
-      C --> L[Local inference runtime]
-      C --> M[Local data and task storage]
-      A --> S[Simon assistant interface]
-      S --> B
+    D[Authorized LAN clients] --> A[Authenticated access]
+    subgraph Host[Proposed compact host]
+    A --> S[Simon]
+    S --> B[Bridge]
+    B --> C[Cortex and Gateway]
+    C --> L[Local inference]
+    C --> M[Local storage]
     end
-    C -. Explicitly approved external requests .-> R[Optional cloud providers]
+    C -. Explicitly approved remote requests .-> R[Optional cloud services]
 ```
 
-Concept only: a dedicated commercial mini-PC or equivalent host, rather than custom manufacturing. The actual network architecture, operating system, hardware model and access method have not been finalized. A local network is not a security boundary by itself.
+The device does not need to replace the router. OS, hardware and access protocol remain to be selected. Keep management endpoints private; a local network is not a trusted boundary.
 
-## Design requirements to validate
+| Data | Intended policy | Validation |
+|---|---|---|
+| Prompts and attachments | Local when selected; no silent remote fallback | Controlled bench, real-model egress test pending |
+| Memory | Explicit selection, local persistence, deletion | 05D bench; Obsidian pending |
+| Credentials | Protected local store; never in logs | Synthetic tokens; final review pending |
+| Task results | Session isolation and explicit retry | Bench pass, native integration pending |
+| External calls | Explicit destination and cost authorization | Provider integration pending |
 
-- Deny unapproved external routing in local-only mode; fail visibly when local inference is unavailable.
-- Require authenticated and authorized client access; prevent unrestricted exposure to the internet.
-- Separate user permissions and sensitive storage; protect credentials and encrypted data where appropriate.
-- Document which features use local processing, external APIs or both.
-- Measure task quality, latency and resource use before making claims about performance.
-- Preserve user control over permissions, model selection, data export and deletion.
-
-No security certification or production deployment is claimed.
+See [security](privacy-security.md) and [validation](validation-plan.md).

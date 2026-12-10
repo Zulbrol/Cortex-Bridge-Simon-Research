@@ -1,0 +1,9 @@
+Início UTC 2026-12-10T20:55:33+00:00
+001 +10.3s PASS test_agenda_busca.py PASS busca centro e retorno de foco, agenda CRUD/reinício, ato de exclusão cancelável e verificação de origem.
+002 +13.9s PASS test_conversa_bridge.py PASS Conversa 440/720/1440 px, HTTP local autenticado, 429 e retorno, anexo, contexto e bloqueio de rota não confirmada.
+003 +19.9s PASS test_hud_voz.py PASS controles HUD, sessão comum, estado local, ditado sem autoenvio e medidor acionado só por amostras.
+004 +23.1s PASS test_workspace.py PASS rotas reais: histórico somente leitura, catálogo/Bridge não verificado e Memória por arquivo.
+005 +23.9s PASS test_host_sem_bridge.py PASS host real inicia sem Bridge; Agenda responde e envio segue bloqueado.
+006 +24.0s PASS test_audio_lifecycle.py PASS troca voz/ditado com parada confirmada e falha de microfone durante inicialização.
+PASS motor em stopping recusa novo start e só confirma idle após liberação sintética.
+Fim UTC 2026-12-10T20:55:57+00:00 | 24.0s | 6 execuções | 0 falhas

@@ -1,0 +1,3 @@
+PASS texto: requisição local real, inferência determinística de teste
+PASS PNG servido é decodificável e idêntico ao arquivo fonte: sha256 a8e7fa1c579f0f98dd7d18966dff8acaee0c9d00e8d373b231e6579300304fd4
+PASS falha terminal sem imagem falsa, novo pedido manual recupera

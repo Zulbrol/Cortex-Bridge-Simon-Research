@@ -1,0 +1,3 @@
+PASS default off, selected JSON data only, fixed instructions, no tools/IDs, derived answer excluded from later model history, replay
+PASS concurrent edit, stale selection, route fail-closed, session-bound consent, persistence, forget and no derived context
+PASS actual 05C GET results, explicit validation, success/failure independent of verdict, limit, search, discard, restart, storage error

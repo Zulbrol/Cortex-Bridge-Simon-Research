@@ -1,30 +1,24 @@
-# Prototype validation plan
+# Prototype validation protocol
 
-## Objective
+Proposed engineering acceptance targets; no new execution is claimed. Freeze versions, package hashes, OS, hardware, model/runtime, test data, commands and expected outcomes. Use disposable profiles and synthetic inputs. Preserve failures/skips and rollback.
 
-Build and evaluate a local-first AI appliance on commercially available hardware for residential and small-business environments. This is a proposed research phase, not completed work or an assurance of funding.
+| ID | Experiment | Initial acceptance target |
+|---|---|---|
+| A1 | Native launch/restart | Exact version and rollback confirmed |
+| A2 | Real local inference | At least ten fixed requests; actual model outputs; zero unauthorized outbound requests |
+| A3 | Client isolation and recovery | No cross-session content or automatic replay of uncertain requests |
+| A4 | Audio/HUD | Ten repeated physical microphone/speaker trials; record clipping, interruption, latency and scaling |
+| A5 | Persistent memory | Opt-in CRUD, restart, isolation, no unselected memory in payload |
+| A6 | Obsidian | Disposable vault: real records/links, edits and deletion; document sync direction |
+| A7 | Remote routes | Explicit eligibility and cost authorization; no silent paid fallback |
+| A8 | Bridge V1 | Map all applicable requirements to frozen-version evidence |
 
-## Experimental stages
+## Appliance
 
-1. Establish a repeatable baseline on the existing development PC; verify current component versions, local-only routing, error handling and real user-facing tasks.
-2. Subject to resources and compatibility checks, select a compact host with suitable memory, model runtime support and energy characteristics. Validate installation and secure access from authorized LAN devices.
-3. Compare a fixed set of tasks across local and explicitly selected cloud modes at comparable task quality. Record unsuccessful tasks and unavailable features.
-4. Document the prototype, results, limitations and practical setup requirements. No mass production is part of the initial validation.
+Select compatible host after runtime, OS, RAM, driver and price verification. Test at least two concurrent authorized LAN clients, encrypted authenticated transport, unknown/revoked client rejection and service interruption. No uncontrolled management API exposure.
 
-## Metrics and acceptance evidence
+## Comparative experiments
 
-| Dimension | Measurement approach |
-| --- | --- |
-| Functional quality | Fixed task suite, success criteria, human review where necessary; report pass/fail/skip |
-| Latency and throughput | Cold/warm start; median and tail latency; tokens per second where observable |
-| Electricity | Wall-meter idle and active power; watt-hours per completed task; include idle time for always-on use |
-| Water and emissions | Transparent estimates with regional electricity and provider-specific information when available; report uncertainty and direct versus indirect water impacts separately |
-| Privacy | Synthetic sensitive test inputs; verify no unauthorized outbound requests during supported local-only workflows |
-| Security | Authentication, access control, isolation, restart and failure handling, and authorized negative tests in a controlled environment |
-| Affordability | Hardware amortization, electricity, maintenance, model/API fees and task success; compare equivalent use cases |
+Use at least 20 distinct tasks and three repetitions per condition where feasible. Compare at matched correctness criteria, not merely equal token counts. Record outcomes, context, latency, cold/warm start, tokens, idle draw, wall-meter Wh per successful task and failed attempts. Track cost including amortization and electricity. Do not manufacture unavailable cloud energy/water values.
 
-Cloud providers may not expose comparable per-task energy or water data. Where data are unavailable, report that limitation rather than inventing precise savings. Local processing is not inherently cheaper, safer or greener in every scenario.
-
-## Resource needs
-
-Potential needs include a compact research host, network equipment, energy measurement, storage, and a limited external API budget for controlled comparisons. Actual procurement depends on funding, hardware compatibility and quotations. No hardware has been represented as acquired through this research proposal.
+Every evidence entry should include date, version, environment, procedure, expected and observed outcomes, elapsed time, source digest and limitations. Independent reproduction requires a new actual run.

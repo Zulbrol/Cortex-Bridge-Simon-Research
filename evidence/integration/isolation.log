@@ -1,0 +1,4 @@
+PASS explicit Simon, direct Cortex, legacy Bridge, auth, unknown identity, same-ID replay
+PASS overlap direct Cortex and Simon, dispatch shared, local 429 manual retry
+PASS Bridge admission proof vs model 429 uncertainty; explicit retry only; isolated content and no audio
+PASS production DOM clicks both directions, shared busy, drafts/attachment, manual recovery, no automatic generation/audio

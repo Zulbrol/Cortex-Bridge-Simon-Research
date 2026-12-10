@@ -1,38 +1,61 @@
+<p align="center"><img src="media/branding/research-banner.svg" alt="Cortex Bridge Simon — local-first AI research" width="100%"></p>
+
 # Cortex · Bridge · Simon
-**Local-first AI infrastructure for homes and small businesses**
+**Local-first AI infrastructure for homes and small businesses.**  
+Independent technology research · Brazil · December 2026
 
-Public technical documentation | Research prototype | December 2026
+[Technical portfolio (PDF)](presentation/Research-Portfolio-v0.3.pdf) · [Evidence](docs/evidence.md) · [Demo](media/README.md) · [Roadmap](docs/roadmap.md) · [Português](README.pt-BR.md)
 
-This repository documents a work-in-progress AI ecosystem that explores how useful AI assistants and agent workflows can run on personally controlled computing infrastructure. It contains documentation and an evidence register, not the application source code or a funding application.
+> Research-stage prototype. Bench tests and historical software measurements are available. The dedicated appliance, secure LAN, real-model end-to-end acceptance and environmental benefits remain unverified.
 
 ## The ecosystem
 
-| Component | Role | Current documented state |
-| --- | --- | --- |
-| Cortex | Desktop agent workflows, model routing and task orchestration | Implemented development components; historical local-model and software tests reported |
-| Bridge | Local service connecting clients with inference and tools | Early authenticated, loopback-only pilot documented |
-| Simon | Personal assistant interface, voice and task interactions | Development prototype; historical voice architecture includes remote services and a local text fallback |
-| Dedicated appliance | Compact household or small-business AI server | Proposed; hardware, Linux compatibility and secure LAN deployment remain unvalidated |
+A compact user-controlled host could execute supported AI workloads locally and serve authorized devices. Optional remote routes would be explicitly selected. We investigate access, privacy and environmental performance at comparable task quality.
 
-The longer-term objective is a local-first system that can run supported tasks without sending their content to a remote model, while allowing explicitly chosen external services for other tasks. A dedicated mini-PC is a possible research platform, not a finished product.
+| Component | Role | Evidence |
+|---|---|---|
+| Simon | Assistant, conversation, agenda and task controls | [Candidate UI and bench checks](media/README.md) |
+| Bridge | Authenticated local service and client routing | [Pilot and recovery logs](evidence/bridge/) |
+| Cortex | Agent workflows, routing and Gateway | [MCP and file delivery](evidence/cortex/) |
+| Appliance | Compact commercial host | [Proposed research](docs/roadmap.md); not built |
+
+## Demonstration
+
+[![Simon command center](media/screenshots/Simon-01-Central.png)](media/README.md)
+
+*Simon candidate, Linux/Chromium, December 10, 2026. Unavailable and unverified connections are visible. Not a Windows executable acceptance result.*
+
+[**Watch/download the original 16.32-second video**](media/demonstrations/Simon-interface-em-uso.mp4) · [Conversation](media/screenshots/Simon-02-Conversa.png) · [Quick panel](media/screenshots/Simon-03-Painel.png)
+
+The recorded video uses controlled model responses. It does not establish live model inference or physical audio playback.
+
+## Recorded results
+
+- Simon: 33 render cases (11 surfaces × three widths); six regression executions passed.
+- Cortex: seven MCP tools exercised against a real local Gateway; zero inference in that retest.
+- Bridge: ten pilot tests passed; recorded recovery from HTTP 503 without replay.
+- Integration: four recorded PASS groups for identity, overlapping requests, retry and UI separation with controlled outputs.
+
+[Selected logs and provenance](evidence/README.md) · [Full evidence register](docs/evidence.md). Tests were not rerun during this documentation review.
 
 ## Research questions
 
-- **Access and affordability:** can useful AI workflows be delivered at a lower total cost for people with limited resources?
-- **Privacy and security:** can sensitive data remain local for supported workflows, with clear authorization and auditable outbound requests?
-- **Environmental performance:** under what conditions does local inference use less energy or water-associated resources than cloud alternatives at comparable quality?
-
-These are hypotheses. This repository does not claim verified environmental savings, complete offline operation, enterprise-grade security or commercial readiness.
+**Access:** lower total cost at comparable quality? **Privacy:** supported sensitive workflows remain local, with explicit routing authorization? **Environment:** under which conditions are electricity and water-associated impacts lower per successful task? These are research hypotheses, not verified savings.
 
 ## Documentation
 
-- [Architecture and data boundaries](docs/architecture.md)
-- [Technical evidence and limitations](docs/evidence.md)
-- [Prototype validation plan](docs/validation-plan.md)
-- [Media and demonstration register](media/README.md)
+| Document | Purpose |
+|---|---|
+| [Architecture](docs/architecture.md) | Historical, bench and proposed topology |
+| [Status](docs/status.md) · [Validation](docs/validation-plan.md) | Capability matrix and acceptance protocol |
+| [Security](docs/privacy-security.md) · [Sustainability](docs/sustainability.md) | Threat model and measurement methodology |
+| [Roadmap](docs/roadmap.md) · [Budget](docs/budget.md) | Six-month research plan and indicative costs |
+| [Related work](docs/related-work.md) · [Risks](docs/risks.md) | Positioning and limitations |
+| [Attribution](docs/attribution.md) · [References](docs/references.md) | Upstream foundations and external sources |
+| [Portfolio](presentation/README.md) · [Changelog](CHANGELOG.md) | Frozen PDF and documentation history |
 
-## Provenance and scope
+## Provenance
 
-Maintained under the Zulbrol GitHub account. The project integrates and adapts existing software and model ecosystems; it is not a claim to have trained the underlying models or authored all upstream software. Historical Cortex documentation identifies Goose as an application/agent foundation; historical Simon documentation credits FatihMakes' JARVIS / Mark-XXXIX-OR project. Model runtimes and models have their own upstream licenses. Review attribution and licensing before distributing binaries or source code.
+Maintained under Zulbrol. Individual, AI-assisted development; approximately six months and ten hours per week are developer-reported estimates. Existing software and models retain their respective licenses. This repository contains public documentation and selected evidence, not private source code, credentials or the complete evidence archive.
 
-This public repository deliberately excludes implementation code, credentials, private configuration and raw personal logs. No license is granted here for the separate implementation repositories. This documentation is a technical overview prepared with AI assistance; it is separate from any applicant-authored grant proposal.
+This AI-assisted technical portfolio is not an applicant-authored funding proposal. Confirm the institution's rules before submitting or linking supporting material.

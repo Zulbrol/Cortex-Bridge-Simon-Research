@@ -1,0 +1,9 @@
+PASS initialize, ping e catálogo MCP
+PASS Gateway real: cortex_gateway_status
+PASS Gateway real: cortex_route_status
+PASS Gateway real: cortex_task_activity
+PASS Gateway real: cortex_workspace_review
+PASS Gateway real: cortex_workspace_diff
+PASS Gateway real: cortex_checkpoint_list
+PASS Gateway real: cortex_checkpoint_read
+PASS checkpoint ausente, recuperação sem reiniciar e zero inferências

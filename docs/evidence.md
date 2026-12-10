@@ -13,11 +13,11 @@ Status: preliminary documentary review, December 2026. Figures below are histori
 
 ## December 10, 2026 — evidence bundle review
 
-The supplied private evidence archive contains 120 entries, including its SHA-256 manifest. All 119 manifest entries matched their supplied hashes. Archive SHA-256 also matched the storage-provider metadata. Integrity verification establishes file consistency, not independent validation of test conclusions. The tests below were recorded by the project team; they were not rerun in this review.
+The supplied private evidence archive contains 120 entries, including its SHA-256 manifest. All 119 manifest entries matched their supplied hashes. Archive SHA-256 also matched the storage-provider metadata. Integrity verification establishes file consistency, not independent validation of test conclusions. The tests below were recorded during project development; they were not rerun in this review. [Selected public source records and digests](../evidence/README.md) are available.
 
 | ID | Evidence file | Recorded result | Scope and limitations |
 | --- | --- | --- | --- |
-| S-02 | `regressao-integrada-final.log`, `verificacao-ui.log` | Six regression executions passed in 24.0 s; 33 interface surfaces rendered and checked | Linux/Chromium candidate and controlled model responses; no native Windows acceptance |
+| S-02 | `regressao-integrada-final.log`, `verificacao-ui.log` | Six regression executions passed in 24.0 s; 33 render cases (11 surfaces × three widths) checked | Linux/Chromium candidate and controlled model responses; no native Windows acceptance |
 | S-03 | `faber-queue-integrada.log` | Four tests passed; local Piper Faber produced 4.1 s PCM, first write at 326.3 ms | Test audio sink; not a physical speaker measurement or perceived quality assessment |
 | C-05 | `RETESTE-MCP-2026-12-10.log` | Seven MCP tools exercised against a real local Gateway; recovery after missing checkpoint | Disposable workspace, zero model inference; not native UI verification |
 | C-06 | `gateway-texto-png.log` | Controlled text request, PNG file integrity and explicit retry after failure | File delivery contract, not verified AI image generation |
@@ -26,14 +26,17 @@ The supplied private evidence archive contains 120 entries, including its SHA-25
 
 An earlier integrated identity log records a failed assertion. The December retest records passes within its bench scope; this does not establish that all deployed builds are fixed. The historical 21/26 Bridge milestone is not a fresh acceptance tally. Actual offline model inference on the frozen stack, physical audio, native Windows acceptance, external provider integration and secure LAN deployment remain open. Local AI image and video generation are excluded from acceptance on the current development hardware.
 
-The supplied evidence includes a 16.32-second Simon candidate interface recording and captures; the Cortex and Bridge PNGs are visual reproductions of logs, not native UI screenshots. The raw archive remains private.
+The supplied evidence includes a 16.32-second Simon candidate interface recording and captures, now [published](../media/README.md). The Cortex and Bridge PNGs reproduce logs, not native UI. The raw archive remains private. An earlier Simon report records a legacy Agenda assertion failure; the subsequent six regression executions passed in their own scope, not as proof of all versions.
+
+| S-04 | [05C log](../evidence/simon/05c.log) | Scheduling, cancellation, recovery and durable results | HTTP bench; zero model POST |
+| S-05 | [05D log](../evidence/simon/05d.log) | Opt-in memory, persistence, forget and storage failure checks | Bench; Obsidian and native acceptance pending |
 
 ## What is not yet evidenced here
 
 - Current complete Cortex–Bridge–Simon integration on the user's computer.
 - Current Windows executable installation, Linux deployment or secure multi-device LAN operation.
 - Measured energy or water savings, total-cost savings or independent security assurance.
-- Current native Cortex/Bridge UI recordings and continuous end-to-end real-model demonstrations. Simon candidate captures and the recorded bench logs are available in the private bundle, but not yet published here.
+- Current native Cortex/Bridge UI recordings and continuous end-to-end real-model demonstrations. Selected Simon candidate captures, video and bench logs are now published.
 
 ## Evidence requirements for future updates
 

@@ -1,0 +1,5 @@
+1c45665a580721d293d2d0bdce9e9a3837e2bc2168366aaf4e055bf5bf83893e  presentation/Research-Portfolio-v0.3.pdf
+6fce2f8762b83de39ba96b86e34a6cb0cc2d8fe1485bb19f6f4fc2f70edfa876  media/screenshots/Simon-01-Central.png
+460bff661503057abe6787985decea1fb5c89f6f9158fe25d06d8cb46f47aa1f  media/screenshots/Simon-02-Conversa.png
+96daa06e6844e24812bf2256cd8bf6f82f424561557a4542c7657075eb7d6af8  media/screenshots/Simon-03-Painel.png
+3da7b9b2ceb6156cb9d2dd21ec2c0d51cd35801c74e0534dd3694fccccb309f7  media/demonstrations/Simon-interface-em-uso.mp4

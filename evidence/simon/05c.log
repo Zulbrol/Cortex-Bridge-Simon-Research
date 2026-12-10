@@ -1,0 +1,3 @@
+PASS real HTTP: old DB, explicit schedule, auth/allowlist, idempotent retry, real GET, concurrent edit/cancel rejected, durable result
+PASS cancellation/edit/delete before claim, pending recovery after restart, claimed uncertain not replayed, late result discarded
+PASS HTTP failures/auth/route, legacy columns, retention and past rejection, DST gap/fold on Linux; zero model POST

@@ -1,0 +1,2 @@
+PASS Gateway HTTP interrompido/religado, Bridge vivo e degradado (erro 503), recuperou sem replay.
+Escopo: listener e serviços locais reais, inferência controlada. Nenhum Windows ou provedor externo.
