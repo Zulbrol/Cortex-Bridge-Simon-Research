@@ -1,4 +1,4 @@
-[English / original](../../README.md) · [Español](./README.md) · [Idiomas](../README.md)
+[English / original](../../README.md) · [Español](./README.md) · [Français](../fr/README.md) · [Idiomas](../README.md)
 
 <p align="center"><img src="../../media/branding/research-banner.svg" alt="Cortex Bridge Simon — investigación de IA con prioridad local" width="100%"></p>
 
