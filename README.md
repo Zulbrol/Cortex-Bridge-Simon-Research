@@ -1,10 +1,12 @@
 <p align="center"><img src="media/branding/research-banner.svg" alt="Cortex Bridge Simon — local-first AI research" width="100%"></p>
 
+[English](README.md) · [Português (Brasil)](i18n/pt-BR/README.md) · [Translation status](i18n/README.md)
+
 # Cortex · Bridge · Simon
 **Local-first AI infrastructure for homes and small businesses.**  
 Independent technology research · Brazil · December 2026
 
-[Technical portfolio (PDF)](presentation/Research-Portfolio-v0.3.pdf) · [Evidence](docs/evidence.md) · [Demo](media/README.md) · [Roadmap](docs/roadmap.md) · [Português](README.pt-BR.md)
+[Technical portfolio (PDF)](presentation/Research-Portfolio-v0.3.pdf) · [Evidence](docs/evidence.md) · [Demo](media/README.md) · [Roadmap](docs/roadmap.md) · [Português](i18n/pt-BR/README.md)
 
 > Research-stage prototype. Bench tests and historical software measurements are available. The dedicated appliance, secure LAN, real-model end-to-end acceptance and environmental benefits remain unverified.
 
