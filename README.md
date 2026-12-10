@@ -1,6 +1,6 @@
 <p align="center"><img src="media/branding/research-banner.svg" alt="Cortex Bridge Simon — local-first AI research" width="100%"></p>
 
-[English](README.md) · [Português (Brasil)](i18n/pt-BR/README.md) · [Español](i18n/es/README.md) · [Français](i18n/fr/README.md) · [简体中文](i18n/zh-Hans/README.md) · [हिन्दी](i18n/hi/README.md) · [العربية](i18n/ar/README.md) · [Bahasa Indonesia](i18n/id/README.md) · [Translation status](i18n/README.md)
+[English](README.md) · [Português (Brasil)](i18n/pt-BR/README.md) · [Español](i18n/es/README.md) · [Français](i18n/fr/README.md) · [简体中文](i18n/zh-Hans/README.md) · [हिन्दी](i18n/hi/README.md) · [العربية](i18n/ar/README.md) · [Bahasa Indonesia](i18n/id/README.md) · [বাংলা](i18n/bn/README.md) · [Translation status](i18n/README.md)
 
 # Cortex · Bridge · Simon
 **Local-first AI infrastructure for homes and small businesses.**  
