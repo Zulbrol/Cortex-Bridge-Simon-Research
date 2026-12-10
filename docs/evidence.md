@@ -11,12 +11,29 @@ Status: preliminary documentary review, December 2026. Figures below are histori
 | B-01 | Bridge README, local pilot 0.1 | Local API, token-based access, dedicated local routing through Cortex and a local image-generation workflow described | Loopback-only pilot; image availability conditional; no independent integration run in this review |
 | S-01 | Simon historical README and ARCHITECTURE.md | Desktop voice interface, task controls and local Cortex text fallback documented; historical voice path uses a remote provider | Earlier architecture under the JARVIS identity, not proof of the latest Simon release |
 
+## December 10, 2026 — evidence bundle review
+
+The supplied private evidence archive contains 120 entries, including its SHA-256 manifest. All 119 manifest entries matched their supplied hashes. Archive SHA-256 also matched the storage-provider metadata. Integrity verification establishes file consistency, not independent validation of test conclusions. The tests below were recorded by the project team; they were not rerun in this review.
+
+| ID | Evidence file | Recorded result | Scope and limitations |
+| --- | --- | --- | --- |
+| S-02 | `regressao-integrada-final.log`, `verificacao-ui.log` | Six regression executions passed in 24.0 s; 33 interface surfaces rendered and checked | Linux/Chromium candidate and controlled model responses; no native Windows acceptance |
+| S-03 | `faber-queue-integrada.log` | Four tests passed; local Piper Faber produced 4.1 s PCM, first write at 326.3 ms | Test audio sink; not a physical speaker measurement or perceived quality assessment |
+| C-05 | `RETESTE-MCP-2026-12-10.log` | Seven MCP tools exercised against a real local Gateway; recovery after missing checkpoint | Disposable workspace, zero model inference; not native UI verification |
+| C-06 | `gateway-texto-png.log` | Controlled text request, PNG file integrity and explicit retry after failure | File delivery contract, not verified AI image generation |
+| B-02 | `regressao-piloto.log`, `recuperacao-processos.log` | Ten pilot tests passed; Gateway process stopped/restarted, Bridge returned 503 and recovered without replay | Real local listener; controlled inference; not final Windows acceptance |
+| I-01 | `RETESTE-ISOLAMENTO-2026-12-10.log` | Four PASS groups for client identity, overlapping requests, explicit retry and UI separation | Real local services and browser UI; controlled model output |
+
+An earlier integrated identity log records a failed assertion. The December retest records passes within its bench scope; this does not establish that all deployed builds are fixed. The historical 21/26 Bridge milestone is not a fresh acceptance tally. Actual offline model inference on the frozen stack, physical audio, native Windows acceptance, external provider integration and secure LAN deployment remain open. Local AI image and video generation are excluded from acceptance on the current development hardware.
+
+The supplied evidence includes a 16.32-second Simon candidate interface recording and captures; the Cortex and Bridge PNGs are visual reproductions of logs, not native UI screenshots. The raw archive remains private.
+
 ## What is not yet evidenced here
 
 - Current complete Cortex–Bridge–Simon integration on the user's computer.
 - Current Windows executable installation, Linux deployment or secure multi-device LAN operation.
 - Measured energy or water savings, total-cost savings or independent security assurance.
-- Authentic current screenshots, continuous demonstration recordings and sanitized raw logs.
+- Current native Cortex/Bridge UI recordings and continuous end-to-end real-model demonstrations. Simon candidate captures and the recorded bench logs are available in the private bundle, but not yet published here.
 
 ## Evidence requirements for future updates
 
