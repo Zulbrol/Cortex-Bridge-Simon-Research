@@ -8,7 +8,7 @@ Target: the ten most spoken languages by total speakers (Ethnologue 2026, native
 | [Português (Brasil)](pt-BR/README.md) | pt-BR | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
 | Mandarin Chinese | zh-Hans | Pending |
 | Hindi | hi | Pending |
-| Spanish | es | Pending |
+| [Español](es/README.md) | es | 19 Markdown documents translated; PDF, raw logs and original media unchanged |
 | Modern Standard Arabic | ar | Pending |
 | French | fr | Pending |
 | Bengali | bn | Pending |
