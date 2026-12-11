@@ -14,3 +14,5 @@
 ![প্রার্থী কথোপকথন](../../../media/screenshots/Simon-02-Conversa.png)
 
 [উৎস হ্যাশ](../evidence/README.md)। নেটিভ Cortex/Bridge রেকর্ডিং, বাস্তব মডেল একীকরণ ডেমো ও বাস্তব যন্ত্রের ফুটেজ বাকি। পুরোনো নকশা ভিডিও ও লগ রেন্ডারিং নেটিভ UI স্ক্রিনশট নয়।
+
+[স্ক্রিনশট নির্দেশিকা](screenshots/guide.md) · [নিঃশব্দ ভিডিওর সময়নির্ভর বিবরণ](../../../media/demonstrations/Simon-interface-em-uso.bn.vtt)

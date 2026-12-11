@@ -14,3 +14,5 @@
 ![候选对话界面](../../../media/screenshots/Simon-02-Conversa.png)
 
 [源摘要](../evidence/README.md)。原生 Cortex/Bridge 录像、真实模型集成演示及实体设备影像待完成。历史设计视频和日志渲染不是原生 UI 截图。
+
+[截图指南](screenshots/guide.md) · [无声视频的定时描述](../../../media/demonstrations/Simon-interface-em-uso.zh-Hans.vtt)

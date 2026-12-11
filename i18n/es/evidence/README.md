@@ -18,3 +18,5 @@
 | [Aislamiento](../../../evidence/integration/isolation.log) | `68968ece189336e45fc3f7174105e6f7077ca6a370c6c6001e71f176e6b7cf74` |
 
 [Manifiesto SHA-256 de multimedia y PDF](../../../evidence/SHA256SUMS.txt) (rutas relativas a raíz del repositorio). [Limitaciones](../docs/evidence.md). Los extractos traducidos son explicativos; los hashes identifican las fuentes originales.
+
+[Simon R02 — memoria de conversación y Obsidian](simon/memory-r02/README.md)

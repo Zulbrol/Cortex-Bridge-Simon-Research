@@ -14,3 +14,5 @@ Berkas asli arsip 10 Desember, byte dan SHA-256 diverifikasi. Tangkapan layar da
 ![Percakapan kandidat](../../../media/screenshots/Simon-02-Conversa.png)
 
 [Hash sumber](../evidence/README.md). Rekaman native Cortex/Bridge, demonstrasi integrasi model nyata, dan rekaman perangkat fisik tertunda. Video desain historis dan rendering log bukan tangkapan UI native.
+
+[Panduan tangkapan layar](screenshots/guide.md) · [Deskripsi video bisu bertanda waktu](../../../media/demonstrations/Simon-interface-em-uso.id.vtt)

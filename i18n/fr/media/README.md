@@ -14,3 +14,5 @@ Fichiers originaux de l’archive du 10 décembre, octets et SHA-256 vérifiés.
 ![Conversation candidate](../../../media/screenshots/Simon-02-Conversa.png)
 
 [Empreintes sources](../evidence/README.md). Enregistrements natifs Cortex/Bridge, démonstration intégrée avec modèle réel et images de l’appareil physique en attente. Les anciennes vidéos de conception et rendus de journaux ne sont pas des captures d’UI natives.
+
+[Guide des captures](screenshots/guide.md) · [Description vidéo synchronisée (sans audio)](../../../media/demonstrations/Simon-interface-em-uso.fr.vtt)

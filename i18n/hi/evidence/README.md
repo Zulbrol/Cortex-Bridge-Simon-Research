@@ -18,3 +18,5 @@
 | [पृथक्करण](../../../evidence/integration/isolation.log) | `68968ece189336e45fc3f7174105e6f7077ca6a370c6c6001e71f176e6b7cf74` |
 
 [मीडिया और PDF SHA-256 सूची](../../../evidence/SHA256SUMS.txt) (पथ रिपॉज़िटरी रूट से सापेक्ष)। [साक्ष्य सीमाएँ](../docs/evidence.md)। अनूदित अंश व्याख्यात्मक हैं; हैश मूल स्रोतों के हैं।
+
+[Simon R02 — बातचीत की स्मृति और Obsidian](simon/memory-r02/README.md)

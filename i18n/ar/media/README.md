@@ -18,3 +18,5 @@
 [بصمات المصدر](../evidence/README.md). تسجيلات Cortex/Bridge الأصلية وعرض تكامل بنموذج حقيقي وتصوير الجهاز الفعلي معلقة. فيديوهات التصميم التاريخية وصور السجلات ليست لقطات UI أصلية.
 
 </div>
+
+[دليل لقطات الشاشة](screenshots/guide.md) · [وصف زمني للفيديو الصامت](../../../media/demonstrations/Simon-interface-em-uso.ar.vtt)

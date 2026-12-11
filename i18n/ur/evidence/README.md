@@ -32,3 +32,5 @@
 [میڈیا اور PDF SHA-256 فہرست](../../../evidence/SHA256SUMS.txt) (راستے ذخیرے کی جڑ کے لحاظ سے)۔ [شواہد کی حدود](../docs/evidence.md)۔ ترجمہ شدہ اقتباسات وضاحتی ہیں؛ ہیش اصل ذرائع کے ہیں۔
 
 </div>
+
+[Simon R02 — گفتگو کی میموری اور Obsidian](simon/memory-r02/README.md)

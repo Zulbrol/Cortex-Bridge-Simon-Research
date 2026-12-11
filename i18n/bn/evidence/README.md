@@ -18,3 +18,5 @@
 | [বিচ্ছিন্নতা](../../../evidence/integration/isolation.log) | `68968ece189336e45fc3f7174105e6f7077ca6a370c6c6001e71f176e6b7cf74` |
 
 [মিডিয়া ও PDF SHA-256 তালিকা](../../../evidence/SHA256SUMS.txt) (রিপোজিটরি রুট থেকে পাথ)। [প্রমাণের সীমা](../docs/evidence.md)। অনূদিত অংশ ব্যাখ্যামূলক; হ্যাশ মূল উৎস চিহ্নিত করে।
+
+[Simon R02 — কথোপকথনের স্মৃতি ও Obsidian](simon/memory-r02/README.md)

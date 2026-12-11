@@ -18,3 +18,5 @@
 | [隔离](../../../evidence/integration/isolation.log) | `68968ece189336e45fc3f7174105e6f7077ca6a370c6c6001e71f176e6b7cf74` |
 
 [媒体及 PDF SHA-256 清单](../../../evidence/SHA256SUMS.txt)（路径相对于仓库根目录）。[证据局限](../docs/evidence.md)。翻译摘录为说明，摘要指向原始源文件。
+
+[Simon R02 — 对话记忆与 Obsidian](simon/memory-r02/README.md)

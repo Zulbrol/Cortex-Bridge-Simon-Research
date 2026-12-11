@@ -14,3 +14,5 @@
 ![उम्मीदवार बातचीत](../../../media/screenshots/Simon-02-Conversa.png)
 
 [स्रोत हैश](../evidence/README.md)। नेटिव Cortex/Bridge रिकॉर्डिंग, वास्तविक मॉडल एकीकरण प्रदर्शन और भौतिक उपकरण वीडियो शेष हैं। पुराने डिज़ाइन वीडियो और लॉग रेंडरिंग नेटिव UI स्क्रीनशॉट नहीं हैं।
+
+[स्क्रीनशॉट मार्गदर्शिका](screenshots/guide.md) · [मूक वीडियो का समयबद्ध विवरण](../../../media/demonstrations/Simon-interface-em-uso.hi.vtt)

@@ -18,3 +18,5 @@
 | [Isolasi](../../../evidence/integration/isolation.log) | `68968ece189336e45fc3f7174105e6f7077ca6a370c6c6001e71f176e6b7cf74` |
 
 [Manifes SHA-256 media dan PDF](../../../evidence/SHA256SUMS.txt) (jalur relatif terhadap akar repositori). [Keterbatasan bukti](../docs/evidence.md). Kutipan terjemahan bersifat penjelasan; hash mengidentifikasi sumber asli.
+
+[Simon R02 — memori percakapan dan Obsidian](simon/memory-r02/README.md)
