@@ -1,4 +1,6 @@
-[English / original](../../../docs/references.md) · [العربية](../README.md) · [اللغات](../../README.md)
+<div dir="rtl" lang="ar">
+
+[الأصل بالإنجليزية](../../../docs/references.md) · [العربية](../README.md) · [اللغات](../../README.md)
 
 # المراجع
 
@@ -11,3 +13,5 @@
 4. NIST SP 800-207، *Zero Trust Architecture*: https://doi.org/10.6028/NIST.SP.800-207
 
 مصادر المشروع: README Cortex التاريخي وREADME Bridge الأولي وبنية Simon والأرشيف الخاص بتاريخ 10 ديسمبر. [سجلات المصدر وبصماتها المختارة](../evidence/README.md). مراجع الأسعار ودعم العتاد في [الملف](../../../presentation/Research-Portfolio-v0.3.pdf) سياقية وليست عروض شراء نهائية.
+
+</div>

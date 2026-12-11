@@ -1,8 +1,8 @@
-[English / original](../../../docs/related-work.md) · [Português (Brasil)](../README.md)
+[Original em inglês](../../../docs/related-work.md) · [Português (Brasil)](../README.md)
 
 # Trabalhos relacionados e posicionamento
 
-Executores de modelos locais, interfaces auto-hospedadas e frameworks de agentes já existem. A contribuição proposta é integração e avaliação, não primeira invenção ou superioridade comprovada.
+Já existem ferramentas de execução local de modelos, interfaces auto-hospedadas e estruturas para criar agentes. A proposta é integrar e avaliar essas peças, sem reivindicar pioneirismo ou superioridade.
 
 | Abordagem | Papel existente | Oportunidade de pesquisa |
 |---|---|---|
@@ -11,4 +11,4 @@ Executores de modelos locais, interfaces auto-hospedadas e frameworks de agentes
 | [Goose](https://github.com/block/goose) | Ferramentas de agentes; base do Cortex | Integração com política explícita de privacidade/roteamento |
 | Assistentes e APIs em nuvem | Acesso gerenciado a modelos | Experimentos de qualidade, custo e latência comparáveis |
 
-Comparação qualitativa, não benchmark independente recurso por recurso.
+Esta comparação é qualitativa. Não houve teste independente de cada recurso.

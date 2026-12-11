@@ -1,0 +1,7 @@
+# Simon R02 — memória de conversas e Obsidian
+
+**Bancada reproduzida em 11/12/2026 (UTC).** O [teste HTTP](memoria_http.log) confirmou persistência após reiniciar o processo, recuperação de fatos relevantes, edição, esquecimento, desligamento e limites. O [teste da interface](memoria_conversa.log) confirmou que os fatos relevantes chegaram ao pedido seguinte. O [teste do cofre](obsidian_memory.log) criou duas notas Markdown e um vínculo real, e verificou renomeação, exclusão e proteção contra sobrescrita. O host e o SQLite eram reais; a conversa usou um substituto controlado do Bridge, sem inferência do Qwen nessa bancada. A medição do log cobre só a busca de memórias.
+
+**Windows real, observado pelo operador.** Na versão R02 instalada lado a lado, ele confirmou que, depois de reabrir o Simon, o aplicativo recuperou um fato de identidade e o sensor de chuva de um projeto de teste quando consultado com o nome cadastrado. Com erro de digitação, o Simon pediu confirmação. Depois de esquecer o projeto, não retornou o fato. O operador também abriu as duas notas sintéticas no Obsidian e confirmou o teste do grafo. Isso não equivale a um log do Windows reproduzido de forma independente.
+
+A voz atual foi reprovada pelo operador. Tolerância a erros de digitação, latência do modelo real, aceitação completa da interface e comunicação de voz continuam pendentes. [Relato em inglês e identificação da compilação](README.md).

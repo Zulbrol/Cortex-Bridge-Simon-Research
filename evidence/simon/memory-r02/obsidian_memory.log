@@ -1,0 +1,2 @@
+PASS UI: criar 2 memórias → criar vínculo → exibir 2 pontos e 1 aresta → gerar 2 notas .md com wikilink para arquivo existente.
+PASS persistência, renomear sem quebrar link, impedir sobrescrita, esquecer com cascata, sincronizar sem apagar notas não gerenciadas.

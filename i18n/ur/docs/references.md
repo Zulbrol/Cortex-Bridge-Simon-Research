@@ -1,4 +1,6 @@
-[English / original](../../../docs/references.md) · [اردو](../README.md) · [زبانیں](../../README.md)
+<div dir="rtl" lang="ur">
+
+[اصل انگریزی متن](../../../docs/references.md) · [اردو](../README.md) · [زبانیں](../../README.md)
 
 # حوالے
 
@@ -11,3 +13,5 @@
 4. NIST SP 800-207، *Zero Trust Architecture*: https://doi.org/10.6028/NIST.SP.800-207
 
 منصوبے کے ذرائع: تاریخی Cortex README، Bridge پائلٹ README، Simon ساخت اور 10 دسمبر کا نجی آرکائیو۔ [منتخب ماخذ لاگز اور ہیش](../evidence/README.md)۔ [پورٹ فولیو](../../../presentation/Research-Portfolio-v0.3.pdf) کے ہارڈ ویئر قیمت اور سپورٹ حوالے سیاقی ہیں، حتمی خریداری کوٹیشن نہیں۔
+
+</div>

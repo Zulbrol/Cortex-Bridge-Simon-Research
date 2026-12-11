@@ -1,0 +1,29 @@
+WEBVTT
+
+NOTE
+On-screen descriptions. The original video contains no audio.
+Candidate interface on Linux/Chromium; test data only.
+
+00:00:00.000 --> 00:00:02.040
+Command Center: connections and tasks.
+
+00:00:02.040 --> 00:00:03.880
+Search for “conversa” (Conversation).
+
+00:00:03.880 --> 00:00:07.280
+A test file is attached in Conversation.
+The user asks what is missing from it.
+
+00:00:07.280 --> 00:00:09.720
+A test reply appears. No live model.
+
+00:00:09.720 --> 00:00:12.480
+The bar opens the Quick Panel
+on the Notifications tab.
+
+00:00:12.480 --> 00:00:14.440
+The Conversation tab shows
+the test response.
+
+00:00:14.440 --> 00:00:16.320
+The panel collapses to the compact bar.

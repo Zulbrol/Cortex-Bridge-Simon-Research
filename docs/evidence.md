@@ -43,3 +43,7 @@ The supplied evidence includes a 16.32-second Simon candidate interface recordin
 For each test, retain a version/commit, date, hardware and OS description, model and routing mode, task input (synthetic data), expected behavior, observed outcome, elapsed time, and redacted supporting logs. Record failures and skipped tests as well as passes. Avoid publishing credentials, personal data, private file paths or internal network details.
 
 A result should be called independently reproduced only when another run with the recorded procedure actually verifies it. New evidence may supersede the historical baseline above.
+
+## December 11 — Simon R02 follow-up
+
+[Fresh bench logs and separate Windows operator observations](../evidence/simon/memory-r02/README.md). This update partially addresses the previous gaps for native installation, memory persistence and Obsidian. It does not establish a complete Windows, voice or offline-inference acceptance.

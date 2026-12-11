@@ -1,0 +1,29 @@
+WEBVTT
+
+NOTE
+Descrição de tela. O vídeo original não tem áudio.
+Interface candidata no Linux/Chromium; dados de teste.
+
+00:00:00.000 --> 00:00:02.040
+Central: conexões e fila de tarefas.
+
+00:00:02.040 --> 00:00:03.880
+Na busca, é digitado “conversa”.
+
+00:00:03.880 --> 00:00:07.280
+Na Conversa, é anexado um arquivo de teste.
+A pergunta: “O que falta neste arquivo?”
+
+00:00:07.280 --> 00:00:09.720
+Resposta de teste, sem modelo real.
+
+00:00:09.720 --> 00:00:12.480
+A barra abre o Painel rápido
+na aba Notificações.
+
+00:00:12.480 --> 00:00:14.440
+No painel, a aba Conversa
+mostra a resposta de teste.
+
+00:00:14.440 --> 00:00:16.320
+O painel se recolhe à barra compacta.

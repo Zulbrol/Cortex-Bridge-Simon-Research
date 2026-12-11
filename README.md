@@ -6,7 +6,7 @@
 **Local-first AI infrastructure for homes and small businesses.**  
 Independent technology research · Brazil · December 2026
 
-[Technical portfolio (PDF)](presentation/Research-Portfolio-v0.3.pdf) · [Evidence](docs/evidence.md) · [Demo](media/README.md) · [Roadmap](docs/roadmap.md) · [Português](i18n/pt-BR/README.md)
+[Technical portfolio (EN / PT-BR)](presentation/README.md) · [Evidence](docs/evidence.md) · [Demo](media/README.md) · [Roadmap](docs/roadmap.md) · [Português](i18n/pt-BR/README.md)
 
 > Research-stage prototype. Bench tests and historical software measurements are available. The dedicated appliance, secure LAN, real-model end-to-end acceptance and environmental benefits remain unverified.
 
@@ -39,6 +39,8 @@ The recorded video uses controlled model responses. It does not establish live m
 - Integration: four recorded PASS groups for identity, overlapping requests, retry and UI separation with controlled outputs.
 
 [Selected logs and provenance](evidence/README.md) · [Full evidence register](docs/evidence.md). Tests were not rerun during this documentation review.
+
+[New follow-up: Simon R02 memory and Obsidian](evidence/simon/memory-r02/README.md). Three bench reproductions and a separate Windows operator report. Physical voice quality is not approved.
 
 ## Research questions
 

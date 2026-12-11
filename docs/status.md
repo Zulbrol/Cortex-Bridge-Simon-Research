@@ -23,3 +23,5 @@ December 10 evidence review. No overall completion percentage is defensible acro
 | Energy, water and cost savings | Hypotheses | Comparative measurements pending |
 
 Next: freeze exact cumulative builds; run Windows acceptance; prove real offline inference and audio; verify memory/Obsidian; reconcile modern Bridge V1; then validate dedicated hardware. No UI menu alone establishes a capability.
+
+**December 11 Simon R02 follow-up:** [memory tests and operator observations](../evidence/simon/memory-r02/README.md). Windows installation, recall/forget and a two-note Obsidian graph were confirmed within that scope. Voice quality and full Windows acceptance remain open. The matrix above is the December 10 baseline.

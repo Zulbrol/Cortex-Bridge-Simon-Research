@@ -1,0 +1,1 @@
+Fresh bench reproduction with real Simon host, SQLite and local Chromium; recorded Bridge test double (not Qwen).

@@ -1,4 +1,4 @@
-[English / original](../../../docs/architecture.md) · [Português (Brasil)](../README.md)
+[Original em inglês](../../../docs/architecture.md) · [Português (Brasil)](../README.md)
 
 # Arquitetura e limites dos dados
 
@@ -6,21 +6,21 @@
 
 ```mermaid
 flowchart LR
-    S[Simon histórico] -. Alternativa local de texto .-> G[Cortex Gateway]
+    S[Simon histórico] -. Rota alternativa de texto local .-> G[Cortex Gateway]
     S -. Voz remota .-> R[Provedor de nuvem]
-    C[Cortex desktop] --> G
-    B[Piloto Bridge em loopback] --> G
-    G --> L[Runtime local]
+    C[Cortex para desktop] --> G
+    B[Piloto do Bridge no próprio computador] --> G
+    G --> L[Ambiente de execução local]
     G -. Rota configurada .-> R
 ```
 
-Este é o desenho documentado anteriormente, não uma evidência da versão integrada mais recente.
+Este diagrama representa a arquitetura documentada à época. Não comprova a integração da versão mais recente.
 
 ## Bancada de dezembro
 
 ```mermaid
 flowchart LR
-    S[Simon candidato / Chromium] --> B[Listener Bridge]
+    S[Simon candidato / Chromium] --> B[Serviço Bridge]
     B --> G[Gateway local]
     C[Cliente de teste Cortex] --> G
     M[Ferramentas MCP] --> G
@@ -28,14 +28,14 @@ flowchart LR
     S -. Bancada separada .-> P[Piper PCM / destino de teste]
 ```
 
-Os testes registrados de isolamento de clientes, recuperação e ferramentas ocorreram em versões candidatas de bancada, não necessariamente na mesma revisão. O reteste MCP não envolveu inferência. A síntese de fala local foi testada separadamente. Veja [evidências](evidence.md).
+Os testes registrados de isolamento de clientes, recuperação e ferramentas ocorreram em versões candidatas de bancada, não necessariamente na mesma revisão. No teste do MCP, não houve geração de respostas pelo modelo. A síntese de fala local foi testada separadamente. Veja [evidências](evidence.md).
 
 ## Equipamento proposto
 
 ```mermaid
 flowchart LR
-    D[Clientes LAN autorizados] --> A[Acesso autenticado]
-    subgraph Host[Host compacto proposto]
+    D[Clientes autorizados na rede local] --> A[Acesso autenticado]
+    subgraph Host[Computador compacto proposto]
     A --> S[Simon]
     S --> B[Bridge]
     B --> C[Cortex e Gateway]
@@ -45,11 +45,11 @@ flowchart LR
     C -. Solicitações remotas explicitamente aprovadas .-> R[Serviços de nuvem opcionais]
 ```
 
-O dispositivo não precisa substituir o roteador. Sistema operacional, hardware e protocolo de acesso ainda serão selecionados. Mantenha endpoints administrativos privados; uma rede local não é um limite confiável por si só.
+O dispositivo não precisa substituir o roteador. Sistema operacional, hardware e protocolo de acesso ainda serão selecionados. As interfaces administrativas devem permanecer privadas. Estar na rede local não torna um cliente confiável.
 
 | Dados | Política pretendida | Validação |
 |---|---|---|
-| Prompts e anexos | Locais quando selecionado; sem fallback remoto silencioso | Bancada controlada; teste de saída de dados com modelo real pendente |
+| Instruções e anexos | Permanecem locais quando o modo local está ativo; sem troca silenciosa para serviços remotos | Testes com respostas controladas; teste de tráfego externo com modelo real pendente |
 | Memória | Seleção explícita, persistência local, exclusão | Bancada 05D; Obsidian pendente |
 | Credenciais | Armazenamento local protegido; nunca nos logs | Tokens sintéticos; revisão final pendente |
 | Resultados de tarefas | Isolamento de sessão e nova tentativa explícita | Bancada aprovada; integração nativa pendente |

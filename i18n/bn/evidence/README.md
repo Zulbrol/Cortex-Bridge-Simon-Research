@@ -7,7 +7,7 @@
 | রেকর্ড | মূল SHA-256 |
 |---|---|
 | [Cortex MCP](../../../evidence/cortex/mcp-retest.log) | `8773dcfb88e259e01d3d8d328e6fe5b60fcdeaec0e6866760e6501bd5ef0e2de` |
-| [Cortex টেক্সট/PNG](../../../evidence/cortex/text-png.log) | `8ee906d6c9ec868d24ac1034c4415e6c78643cfce25d7` |
+| [Cortex টেক্সট/PNG](../../../evidence/cortex/text-png.log) | `8ee906d6c9ec868d24ac1034c4415e6c78643cfce94e70c48eaed762bfce25d7` |
 | [Bridge পুনরুদ্ধার](../../../evidence/bridge/recovery.log) | `a911811d0800dbb07352165086f3c09ae185922ddb325bade03df4294d8d7009` |
 | [Bridge pytest অংশ](bridge/pytest-excerpt.md) | `efcdb0ebbe88feee98e10c204b6de728339e21b2519fa3b3293a9b3e3b6bdf4a` |
 | [Simon UI](../../../evidence/simon/ui-check.log) | `98fbbf47f58f9ea635712b3858ae7bbf3b6d0caf9739f874a890320862bf808a` |
@@ -18,3 +18,5 @@
 | [বিচ্ছিন্নতা](../../../evidence/integration/isolation.log) | `68968ece189336e45fc3f7174105e6f7077ca6a370c6c6001e71f176e6b7cf74` |
 
 [মিডিয়া ও PDF SHA-256 তালিকা](../../../evidence/SHA256SUMS.txt) (রিপোজিটরি রুট থেকে পাথ)। [প্রমাণের সীমা](../docs/evidence.md)। অনূদিত অংশ ব্যাখ্যামূলক; হ্যাশ মূল উৎস চিহ্নিত করে।
+
+[Simon R02 — কথোপকথনের স্মৃতি ও Obsidian](simon/memory-r02/README.md)

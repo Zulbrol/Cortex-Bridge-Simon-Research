@@ -1,11 +1,11 @@
-[English / original](../../../../evidence/bridge/pytest-excerpt.md) · [Português (Brasil)](../../README.md)
+[Original em inglês](../../../../evidence/bridge/pytest-excerpt.md) · [Português (Brasil)](../../README.md)
 
-# Trecho pytest do piloto Bridge
+# Trecho do pytest do piloto do Bridge
 
-Origem: regressao-piloto.log; caminho do aviso de runtime omitido, contagem de avisos preservada.
+Origem: `regressao-piloto.log`. O trecho omite o caminho associado ao aviso do ambiente de execução e preserva a contagem de avisos.
 
 ```text
 10 passed, 1 warning in 0.36s
 ```
 
-Dez aprovados, um aviso, em 0,36 s. Apenas escopo de bancada do piloto; inferência controlada, não Bridge V1 completa. [Trecho original](../../../../evidence/bridge/pytest-excerpt.md).
+Dez testes aprovados e um aviso em 0,36 s. Ensaio de bancada com inferência controlada, limitado ao piloto; não valida o Bridge V1 completo. [Trecho original](../../../../evidence/bridge/pytest-excerpt.md).

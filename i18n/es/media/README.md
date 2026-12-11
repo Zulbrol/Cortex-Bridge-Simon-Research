@@ -14,3 +14,5 @@ Archivos originales del paquete del 10 de diciembre, bytes y SHA-256 verificados
 ![Conversación candidata](../../../media/screenshots/Simon-02-Conversa.png)
 
 [Hashes de origen](../evidence/README.md). Grabaciones nativas Cortex/Bridge, demostración integrada con modelo real e imágenes del dispositivo físico pendientes. Vídeos históricos de diseño y renderizados de registros no son capturas de UI nativa.
+
+[Guía de capturas](screenshots/guide.md) · [Descripción temporizada del vídeo (sin audio)](../../../media/demonstrations/Simon-interface-em-uso.es.vtt)
