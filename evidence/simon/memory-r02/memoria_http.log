@@ -1,0 +1,2 @@
+Medida local, 80 fatos/300 consultas, p95: 1.85 ms; não inclui geração.
+PASS: HTTP autenticado, reenvio idempotente, 6 fatos iniciais, persistência após reinício, recuperação relevante, correção, esquecimento, limites e desligamento.

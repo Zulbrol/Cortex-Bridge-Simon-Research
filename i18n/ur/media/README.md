@@ -1,4 +1,6 @@
-[English / original](../../../media/README.md) · [اردو](../README.md) · [زبانیں](../../README.md)
+<div dir="rtl" lang="ur">
+
+[اصل انگریزی متن](../../../media/README.md) · [اردو](../README.md) · [زبانیں](../../README.md)
 
 # مظاہرے
 
@@ -6,11 +8,13 @@
 
 | اثاثہ | شواہد | حد |
 |---|---|---|
-| [کنٹرول سینٹر](../../../media/screenshots/Simon-01-Central.png) | امیدوار انٹرفیس، منقطع حالتیں | براہ راست کنکشن یا Windows قبولیت نہیں |
+| [کنٹرول سینٹر](../../../media/screenshots/Simon-01-Central.png) | زیرِ آزمائش انٹرفیس، منقطع حالتیں | براہ راست کنکشن یا Windows قبولیت نہیں |
 | [گفتگو](../../../media/screenshots/Simon-02-Conversa.png) | مصنوعی منسلکہ اور گفتگو | کنٹرول شدہ ماڈل جواب |
 | [فوری پینل](../../../media/screenshots/Simon-03-Painel.png) | توسیع شدہ HUD | نیٹو اوورلے یا حقیقی آڈیو نہیں |
 | [اصل 16.32 سیکنڈ MP4](../../../media/demonstrations/Simon-interface-em-uso.mp4) | نیویگیشن، تلاش، چیٹ اور HUD | Linux/Chromium؛ حقیقی ماڈل یا آواز نہیں |
 
 ![امیدوار گفتگو](../../../media/screenshots/Simon-02-Conversa.png)
 
-[ماخذ ہیش](../evidence/README.md)۔ Cortex/Bridge نیٹو ریکارڈنگ، حقیقی ماڈل انضمام مظاہرہ اور حقیقی آلے کی فوٹیج باقی ہیں۔ تاریخی ڈیزائن ویڈیوز اور لاگ رینڈر نیٹو UI اسکرین شاٹس نہیں۔
+[اصل فائلوں کے ہیش](../evidence/README.md)۔ Cortex/Bridge نیٹو ریکارڈنگ، حقیقی ماڈل انضمام مظاہرہ اور حقیقی آلے کی فوٹیج باقی ہیں۔ تاریخی ڈیزائن ویڈیوز اور لاگ رینڈر اصل ایپ کے انٹرفیس اسکرین شاٹس نہیں۔
+
+</div>
