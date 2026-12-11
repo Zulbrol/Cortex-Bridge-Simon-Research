@@ -1,0 +1,37 @@
+name: Localized documentation PDFs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'i18n/**'
+      - 'tools/build_localized_pdfs.py'
+      - '.github/workflows/localized-pdfs.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install renderer and multilingual fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc poppler-utils fonts-noto-core fonts-noto-cjk fonts-noto-extra libpango-1.0-0 libpangoft2-1.0-0
+          python3 -m venv /tmp/pdf-venv
+          /tmp/pdf-venv/bin/pip install 'weasyprint==66.0'
+      - name: Verify evidence and links
+        run: python3 tools/verify_portfolio.py
+      - name: Render and verify eight editions
+        run: |
+          /tmp/pdf-venv/bin/python tools/build_localized_pdfs.py --output /tmp/localized-pdfs --revision "$GITHUB_SHA"
+          cd /tmp/localized-pdfs
+          sha256sum *.pdf > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: localized-documentation-pdfs
+          path: /tmp/localized-pdfs/
+          if-no-files-found: error
