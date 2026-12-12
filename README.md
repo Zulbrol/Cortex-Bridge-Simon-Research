@@ -10,6 +10,8 @@ Independent technology research · Brazil · December 2026
 
 > Research-stage prototype. Bench tests and historical software measurements are available. The dedicated appliance, secure LAN, real-model end-to-end acceptance and environmental benefits remain unverified.
 
+**December 12 development checkpoint:** [reported Windows R05 and integrated local tests](docs/checkpoint-2026-12-12.md) · [Português](i18n/pt-BR/docs/checkpoint-2026-12-12.md). Supporting records pending; no final acceptance or new independent reproduction.
+
 ## The ecosystem
 
 A compact user-controlled host could execute supported AI workloads locally and serve authorized devices. Optional remote routes would be explicitly selected. We investigate access, privacy and environmental performance at comparable task quality.

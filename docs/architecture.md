@@ -54,3 +54,7 @@ The device does not need to replace the router. OS, hardware and access protocol
 | External calls | Explicit destination and cost authorization | Provider integration pending |
 
 See [security](privacy-security.md) and [validation](validation-plan.md).
+
+## December 12 — reported installed local topology
+
+The [handoff checkpoint](checkpoint-2026-12-12.md) describes Simon and Cortex sharing one local Bridge process and one Qwen inference slot; Cortex also has a separate three-operation read-only stdio MCP connection via native Goose. The reported profile disables external routes and distinguishes credentials, verification and explicit activation. Queue metadata is identity-scoped; memory graph and observed route map are different surfaces. This is a reported topology, not a verified egress audit or final appliance design. See CP12-02–06 for limits.

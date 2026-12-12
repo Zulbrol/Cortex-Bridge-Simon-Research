@@ -1,0 +1,7 @@
+[Informe completo (inglés)](../../../docs/checkpoint-2026-12-12.md) · [Informe completo (portugués)](../../pt-BR/docs/checkpoint-2026-12-12.md) · [es](../README.md)
+
+# Checkpoint del 12/12/2026
+
+Resumen del handoff, no evidencia independiente. Simon R05: 5.206 variantes de solicitud, no respuestas únicas; 1.210 previas conservadas. Conversión HTTP 49 ms sin modelo; saludo ~58 ms hasta dispositivo tras reconocimiento, prueba silenciosa. Bridge compartido, Qwen caliente de un solo slot: seguimiento controlado 54,218→7,156 s; tres seguimientos reales 3,391–3,922 s; rechazo concurrente ~170 ms sin iniciar y reintento correcto. Historial frío lento. Cola con metadatos propios; Agenda CRUD y GET de salud, no tareas genéricas. Goose stdio MCP: tres operaciones de solo lectura, no Codex. Rutas externas desactivadas. Memoria/Obsidian, mapas separados, TXT sintético leído por Qwen en 24,45 s. Dos pruebas CLI código 0. Edge aislado: 7 ciclos en 100,2 s a 1440×1000 y 960×740; sin aceptación prolongada WebView2 ni DPI real de dos monitores. Registros pendientes; no versión final.
+
+Actualización: ZIP original localizado y verificado; los cuatro hashes de los PNG/WebM coinciden con su manifiesto. Vídeo 10,32 s, VP8, 1280×900, 25 fps, sin audio. Los binarios no se publicaron por limitación de transferencia; el informe completo registra sus hashes originales. La prueba de 7 ciclos sigue siendo un resultado comunicado.

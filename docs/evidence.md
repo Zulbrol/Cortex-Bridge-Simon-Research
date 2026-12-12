@@ -47,3 +47,7 @@ A result should be called independently reproduced only when another run with th
 ## December 11 — Simon R02 follow-up
 
 [Fresh bench logs and separate Windows operator observations](../evidence/simon/memory-r02/README.md). This update partially addresses the previous gaps for native installation, memory persistence and Obsidian. It does not establish a complete Windows, voice or offline-inference acceptance.
+
+## December 12 — handoff, not a new evidence bundle
+
+[Checkpoint CP12-01–CP12-08](checkpoint-2026-12-12.md) records reported methods, results and limitations, plus a checklist of required supporting records. A subsequently supplied archive was accessed locally: its ZIP digest and all four original media digests matched, and the captures and sampled video frames were inspected. The provenance record is in CP12-08. The binary media are not hosted here; execution logs and package identifiers remain pending. The December 10/11 logs do not prove these new observations; the newly verified source digests identify archive members only, not public media. No independent test reproduction is claimed.
