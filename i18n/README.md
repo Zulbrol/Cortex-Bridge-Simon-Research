@@ -36,3 +36,16 @@ Original logs, SHA-256 manifests and media are evidence: do not replace them wit
 - ur: [اسکرین شاٹس کی رہنمائی](ur/media/screenshots/guide.md) · [Simon R02 — گفتگو کی میموری اور Obsidian](ur/evidence/simon/memory-r02/README.md)
 
 Translations are AI-assisted; the original evidence remains authoritative.
+
+## December 12 checkpoint / Checkpoint de 12/12
+
+Full handoff report: [English](../docs/checkpoint-2026-12-12.md) · [Português (Brasil)](pt-BR/docs/checkpoint-2026-12-12.md). Supporting records pending; these are reported results, not independent reproduction. The eight additional pages below are localized summaries; see the complete reports for methods, limits and evidence requests. AI-assisted translations, native review pending.
+
+- [Checkpoint del 12/12/2026](es/docs/checkpoint-2026-12-12.md)
+- [Point d'étape du 12/12/2026](fr/docs/checkpoint-2026-12-12.md)
+- [2026-12-12 开发检查点](zh-Hans/docs/checkpoint-2026-12-12.md)
+- [12/12/2026 विकास चेकपॉइंट](hi/docs/checkpoint-2026-12-12.md)
+- [نقطة متابعة 12/12/2026](ar/docs/checkpoint-2026-12-12.md)
+- [Checkpoint 12/12/2026](id/docs/checkpoint-2026-12-12.md)
+- [১২/১২/২০২৬ উন্নয়ন চেকপয়েন্ট](bn/docs/checkpoint-2026-12-12.md)
+- [12/12/2026 ترقیاتی چیک پوائنٹ](ur/docs/checkpoint-2026-12-12.md)

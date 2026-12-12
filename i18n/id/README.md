@@ -61,3 +61,5 @@ Video menggunakan respons model terkontrol. Video tidak membuktikan inferensi la
 Dipelihara atas nama Zulbrol. Pengembangan individu berbantuan AI; sekitar enam bulan dan sepuluh jam per minggu merupakan estimasi yang dilaporkan pengembang. Perangkat lunak dan model yang ada mempertahankan lisensinya. Repositori berisi dokumen publik dan bukti terpilih, bukan kode sumber privat, kredensial, atau arsip bukti lengkap.
 
 Portofolio teknis berbantuan AI ini bukan proposal pendanaan yang ditulis pemohon. Konfirmasi aturan lembaga sebelum mengirim atau menautkan materi pendukung.
+
+[Checkpoint 12/12/2026](docs/checkpoint-2026-12-12.md)

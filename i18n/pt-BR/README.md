@@ -10,6 +10,8 @@ Pesquisa tecnológica independente · Brasil · dezembro de 2026
 
 > Protótipo em fase de pesquisa. Há testes de bancada e medições históricas de software. O equipamento dedicado, a operação segura em rede local (LAN), a validação de ponta a ponta com modelos reais e os benefícios ambientais ainda não foram verificados.
 
+**Checkpoint de desenvolvimento de 12/12:** [relato do Windows R05 e da integração local](docs/checkpoint-2026-12-12.md). Registros comprobatórios pendentes; sem aceite final ou nova reprodução independente.
+
 ## O ecossistema
 
 Um equipamento compacto sob controle do usuário poderia executar tarefas de IA compatíveis no próprio equipamento e atender dispositivos autorizados. O uso opcional de serviços remotos dependeria de escolha explícita. Investigamos acesso, privacidade e desempenho ambiental com qualidade comparável nas tarefas.

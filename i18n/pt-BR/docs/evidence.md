@@ -48,3 +48,7 @@ Um resultado só deve ser chamado de reprodução independente quando outra exec
 ## 11 de dezembro de 2026 — novos testes da memória do Simon R02
 
 Foram publicados [logs de novas execuções em bancada e observações separadas no Windows](../../../evidence/simon/memory-r02/LEIA-ME.pt-BR.md). Os resultados cobrem a instalação da versão R02, a persistência e o esquecimento de memórias, e a integração com o Obsidian dentro do escopo indicado. Não comprovam aceitação geral no Windows, qualidade da voz ou funcionamento offline de ponta a ponta com o modelo real.
+
+## 12 de dezembro — relato de handoff, não novo pacote de evidências
+
+O [checkpoint CP12-01–CP12-08](checkpoint-2026-12-12.md) registra métodos, resultados e limites relatados, além dos materiais necessários para validar. Um pacote complementar foi posteriormente acessado: o SHA-256 do ZIP e os quatro hashes das mídias originais coincidiram, e as capturas e quadros amostrados do vídeo foram inspecionados. A proveniência consta em CP12-08. As mídias binárias não estão hospedadas aqui; logs de execução e identificadores dos pacotes continuam pendentes. Os logs de 10/11 de dezembro não comprovam essas novas observações; os novos hashes verificados identificam apenas os membros do ZIP, não mídias públicas. Não se declara reprodução independente dos testes.

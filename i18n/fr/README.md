@@ -61,3 +61,5 @@ La vidéo utilise des réponses de modèle contrôlées. Elle ne démontre ni in
 Maintenu sous Zulbrol. Développement individuel assisté par IA ; environ six mois et dix heures hebdomadaires sont des estimations déclarées par le développeur. Les logiciels et modèles existants conservent leurs licences respectives. Ce dépôt contient la documentation publique et des preuves sélectionnées, non le code source privé, des identifiants ou l’archive complète.
 
 Ce portfolio technique assisté par IA n’est pas une demande de financement rédigée par le candidat. Confirmer les règles de l’institution avant de soumettre ou de lier des pièces justificatives.
+
+[Point d'étape du 12/12/2026](docs/checkpoint-2026-12-12.md)

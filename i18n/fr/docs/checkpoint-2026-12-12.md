@@ -1,0 +1,7 @@
+[Rapport complet (anglais)](../../../docs/checkpoint-2026-12-12.md) · [Rapport complet (portugais)](../../pt-BR/docs/checkpoint-2026-12-12.md) · [fr](../README.md)
+
+# Point d'étape du 12/12/2026
+
+Résumé du transfert, pas de preuve indépendante. Simon R05 : 5 206 variantes de demande, non des réponses uniques ; 1 210 précédentes conservées. Conversion HTTP 49 ms sans modèle ; accueil ~58 ms jusqu'au périphérique après reconnaissance, essai silencieux. Bridge partagé, Qwen chaud à un slot : suivi contrôlé 54,218→7,156 s ; trois suivis réels 3,391–3,922 s ; rejet concurrent ~170 ms sans démarrage et reprise réussie. Historique à froid lent. File limitée aux métadonnées propres ; Agenda CRUD et GET de santé, pas de tâches génériques. Goose stdio MCP : trois opérations en lecture seule, pas Codex. Routes externes désactivées. Mémoire/Obsidian, cartes distinctes, TXT synthétique lu par Qwen en 24,45 s. Deux tests CLI code 0. Edge isolé : 7 cycles en 100,2 s à 1440×1000 et 960×740 ; ni recette prolongée WebView2 ni DPI réel de deux écrans. Justificatifs en attente ; pas de version finale.
+
+Mise à jour : ZIP original retrouvé et vérifié ; les quatre empreintes PNG/WebM correspondent au manifeste. Vidéo 10,32 s, VP8, 1280×900, 25 i/s, sans audio. Fichiers binaires non publiés (limite de transfert) ; empreintes originales dans le rapport complet. Les 7 cycles restent un résultat rapporté.

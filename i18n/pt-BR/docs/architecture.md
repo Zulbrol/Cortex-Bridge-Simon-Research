@@ -56,3 +56,7 @@ O dispositivo não precisa substituir o roteador. Sistema operacional, hardware 
 | Chamadas externas | Autorização explícita de destino e custo | Integração com provedores pendente |
 
 Veja [segurança](privacy-security.md) e [validação](validation-plan.md).
+
+## 12 de dezembro — topologia local instalada relatada
+
+O [checkpoint do handoff](checkpoint-2026-12-12.md) descreve Simon e Cortex compartilhando um processo Bridge local e um slot Qwen. O Cortex possui também integração MCP via stdio, somente leitura, com três operações no Goose nativo. O perfil relatado desativa rotas externas e distingue credencial, verificação e ativação explícita. A fila limita metadados à identidade; grafo de memória e mapa de rota observada são superfícies distintas. Trata-se de topologia relatada, não auditoria de tráfego verificada nem arquitetura final do equipamento. Limites em CP12-02–06.

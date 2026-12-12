@@ -61,3 +61,5 @@ El vídeo utiliza respuestas controladas de modelos. No demuestra inferencia en 
 Mantenido bajo Zulbrol. Desarrollo individual asistido por IA; aproximadamente seis meses y diez horas semanales son estimaciones comunicadas por el desarrollador. El software y los modelos existentes conservan sus respectivas licencias. Este repositorio contiene documentación pública y evidencias seleccionadas, no código fuente privado, credenciales ni el archivo completo de evidencias.
 
 Este portafolio técnico asistido por IA no es una propuesta de financiación redactada por el solicitante. Confirme las reglas de la institución antes de enviar o enlazar material de apoyo.
+
+[Checkpoint del 12/12/2026](docs/checkpoint-2026-12-12.md)

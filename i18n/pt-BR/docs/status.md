@@ -27,3 +27,7 @@ Estado documentado na revisão de evidências de 10 de dezembro. Como os testes 
 Próximos passos registrados: fixar as versões integradas, executar os testes de aceitação no Windows, comprovar inferência real sem internet, validar o áudio e a integração da memória com o Obsidian, conferir os requisitos da versão atual do Bridge V1 e, por fim, validar o equipamento dedicado. Exibir uma opção na interface não comprova que a função opera.
 
 **Atualização de 11 de dezembro: Simon R02.** Os [testes de memória e as observações no Windows](../../../evidence/simon/memory-r02/LEIA-ME.pt-BR.md) registram a instalação, a recuperação e o esquecimento de fatos após reabrir o aplicativo, e o grafo com duas notas no Obsidian. Esses resultados são parciais. A qualidade da voz e a validação completa no Windows continuam em aberto. A matriz acima preserva o estado documentado em 10 de dezembro.
+
+## 12 de dezembro — checkpoint relatado
+
+O [handoff de 12/12](checkpoint-2026-12-12.md) relata testes parciais no Windows instalado, Bridge/Qwen, fila, Agenda, MCP, rotas, memória e anexos. Faltam registros comprobatórios; a matriz anterior continua histórica. Aceite visual nativo em dois monitores, uso prolongado, aceite completo em versões fixadas, auditoria de rede e validação ambiental permanecem em aberto. Sem percentual geral ou versão final.
